@@ -38,16 +38,4 @@
 
 ---
 
-### 🛰️ Visitor Signal
-
 ![Visitors](https://komarev.com/ghpvc/?username=ksi4&style=for-the-badge&color=161b22&label=PROFILE+VISITORS)
-
-```text
-[ SYSTEM STATUS: ONLINE ]
-[ FOCUS: RUST / PYTHON / ELECTRONICS ]
-[ INTERESTS: ANIMALS / CIRCUITS / COMPUTING ]
-
-> keep experimenting.
-> keep learning.
-> never stop building.
-```
