@@ -1,4 +1,4 @@
-# ⚡ `ksi4`
+# ⚡ `ksia`
 
 > `building things, breaking things, learning how things work.`
 
